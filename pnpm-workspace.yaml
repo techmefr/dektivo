@@ -3,3 +3,4 @@ allowBuilds:
 overrides:
   "tar@<8.0.2": "^8.0.2"
   "minimatch@>=9.0.0 <11.0.10": "^11.0.10"
+  "node-forge@<1.5.0": "^1.5.0"
